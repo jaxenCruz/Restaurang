@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nkemdirim — Authentic Cameroonian Cuisine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">Nke<span>m</span>dirim</a>
+
+    <ul class="nav-links">
+      <li><a href="about.html">Our Story</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="reservation.html">Reserve</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <a href="reservation.html" class="nav-reserve">Book a Table</a>
+    <div class="hamburger" id="hamburger" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" onclick="toggleMobileNav()">✕</button>
+    <a href="about.html" onclick="toggleMobileNav()">Our Story</a>
+    <a href="menu.html" onclick="toggleMobileNav()">Menu</a>
+    <a href="reservation.html" onclick="toggleMobileNav()">Reserve</a>
+    <a href="contact.html" onclick="toggleMobileNav()">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-pattern"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">Authentic Cameroonian Cuisine</div>
+      <h1 class="hero-title">
+        Nkemdirim
+        <em>Restaurant</em>
+      </h1>
+      <p class="hero-subtitle">Where tradition meets elegance — a journey through<br>the rich flavours of Cameroon</p>
+
+      <div class="hero-ctas">
+        <a href="menu.html" class="btn-primary">Explore Our Menu</a>
+        <a href="reservation.html" class="btn-outline">Reserve a Table</a>
+      </div>
+
+      <div class="hero-badges" aria-label="Highlights">
+        <span class="badge-pill">Local spices</span>
+        <span class="badge-pill">Slow-cooked classics</span>
+        <span class="badge-pill">Family favourites</span>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M12 5v14M5 12l7 7 7-7"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section id="why" class="section-light">
+    <div class="section-head">
+      <div class="section-eyebrow">Why Nkemdirim</div>
+      <h2 class="section-title">A dining experience that feels <em>like home</em></h2>
+      <p class="section-lead">
+        We honour Cameroonian heritage through timeless recipes, vibrant flavours, and warm service.
+        Every plate is crafted to celebrate the soul of Cameroon.
+      </p>
+    </div>
+
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🍲</div>
+        <h3>Authentic recipes</h3>
+        <p>Classic dishes inspired by regional traditions — made with care and slow-cooked depth.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🔥</div>
+        <h3>Fire & spice</h3>
+        <p>From smoky Suya to rich palm-oil soups, we balance heat and flavour beautifully.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🧑‍🍳</div>
+        <h3>Chef-led quality</h3>
+        <p>We cook with consistency so every bite tastes like the first.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🌿</div>
+        <h3>Fresh ingredients</h3>
+        <p>Local produce and spices that bring brightness, aroma, and true character.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- POPULAR DISHES -->
+  <section id="popular" class="section-dark">
+    <div class="section-head section-head-invert">
+      <div class="section-eyebrow">Popular</div>
+      <h2 class="section-title">Guest favourites, cooked to <em>impress</em></h2>
+      <p class="section-lead">Try these best-sellers on your next visit. Perfect for first-timers and returning regulars.</p>
+    </div>
+
+    <div class="popular-grid">
+      <a class="popular-item" href="menu.html">
+        <div class="popular-title">Ndolé</div>
+        <div class="popular-meta">Signature • Peanut & smoked depth</div>
+      </a>
+      <a class="popular-item" href="menu.html">
+        <div class="popular-title">Achu Soup</div>
+        <div class="popular-meta">Grassfields classic • Creamy & fragrant</div>
+      </a>
+      <a class="popular-item" href="menu.html">
+        <div class="popular-title">Eru & Fufu</div>
+        <div class="popular-meta">South-west gem • Palm-oil richness</div>
+      </a>
+      <a class="popular-item" href="menu.html">
+        <div class="popular-title">Suya Skewers</div>
+        <div class="popular-meta">Street-style • Smoky & spicy</div>
+      </a>
+    </div>
+
+    <div class="section-cta">
+      <a href="menu.html" class="btn-primary">View Full Menu</a>
+      <a href="reservation.html" class="btn-outline">Reserve Now</a>
+    </div>
+  </section>
+
+  <!-- INFO STRIP -->
+  <section id="info" class="section-light">
+    <div class="section-head">
+      <div class="section-eyebrow">Plan your visit</div>
+      <h2 class="section-title">Location, hours & <em>easy booking</em></h2>
+      <p class="section-lead">Everything you need to know before you arrive — plus quick actions to book or get directions.</p>
+    </div>
+
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="info-icon">📍</div>
+        <h3 class="info-title">Our Address</h3>
+        <p class="info-text">
+          Avenue Kennedy, Quartier Bastos<br />
+          Opposite the French Embassy<br />
+          Cameroon
+        </p>
+        <a class="info-link" href="contact.html">Contact page →</a>
+      </div>
+
+      <div class="info-card">
+        <div class="info-icon">🕒</div>
+        <h3 class="info-title">Opening Hours</h3>
+        <p class="info-text">Monday–Thursday 12:00–22:00<br />Friday–Saturday 12:00–23:30<br />Sunday 13:00–21:00</p>
+        <a class="info-link" href="reservation.html">Book for today →</a>
+      </div>
+
+      <div class="info-card">
+        <div class="info-icon">📞</div>
+        <h3 class="info-title">Call / WhatsApp</h3>
+        <p class="info-text">+237 6 75 123 456<br />+237 6 22 987 654<br />Available daily 9am–10pm</p>
+        <a class="info-link" href="tel:+237675123456">Call now →</a>
+      </div>
+    </div>
+
+    <div class="section-cta">
+      <a href="menu.html" class="btn-primary">Explore Menu</a>
+      <a href="reservation.html" class="btn-outline">Reserve a Table</a>
+      <a href="contact.html" class="btn-outline">Directions</a>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" class="section-light">
+    <div class="section-head">
+      <div class="section-eyebrow">How it works</div>
+      <h2 class="section-title">Reserve in minutes. <em>Arrive ready</em>.</h2>
+      <p class="section-lead">Simple steps to plan your evening — from table to confirmation.</p>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-no">01</div>
+        <div class="step-title">Choose your date & time</div>
+        <div class="step-text">Select when you want to dine — we’ll set your booking.</div>
+      </div>
+      <div class="step">
+        <div class="step-no">02</div>
+        <div class="step-title">Tell us your details</div>
+        <div class="step-text">Add your name, phone, guests, and any special requests.</div>
+      </div>
+      <div class="step">
+        <div class="step-no">03</div>
+        <div class="step-title">Receive confirmation</div>
+        <div class="step-text">We’ll confirm shortly so you can relax and enjoy.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section-dark">
+
+    <div class="section-head section-head-invert">
+      <div class="section-eyebrow">FAQ</div>
+      <h2 class="section-title">Questions, answered <em>honestly</em></h2>
+      <p class="section-lead">Quick details about reservations, dining, and what to expect.</p>
+    </div>
+
+    <div class="faq-grid">
+      <div class="faq-item">
+        <div class="faq-q">Do you take walk-ins?</div>
+        <div class="faq-a">Yes — if space is available. Reservations help us serve you faster.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What are your opening hours?</div>
+        <div class="faq-a">Monday–Thursday 12:00–22:00 • Friday–Saturday 12:00–23:30 • Sunday 13:00–21:00.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can I request dietary preferences?</div>
+        <div class="faq-a">Absolutely. Use “Additional Requests” when reserving — we’ll do our best to accommodate.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you serve private events?</div>
+        <div class="faq-a">Yes. For large groups, book early and tell us the occasion — we’ll arrange the rest.</div>
+      </div>
+    </div>
+
+    <div class="section-cta section-cta-invert">
+      <a href="reservation.html" class="btn-primary">Book Your Table</a>
+      <a href="contact.html" class="btn-outline">Contact Us</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logo">Nke<span>m</span>dirim</div>
+    <div class="footer-tagline">The Taste of Cameroon's Heart</div>
+    <div class="footer-divider"></div>
+    <div class="footer-links">
+      <a href="about.html">Our Story</a>
+      <a href="menu.html">Menu</a>
+      <a href="reservation.html">Reservations</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-copy">© 2025 Nkemdirim Restaurant. All rights reserved.</div>
+  </footer>
+
+  <script src="js/shared/nav.js"></script>
+  <script src="js/index/home.js"></script>
+</body>
+</html>
+
+

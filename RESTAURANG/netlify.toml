@@ -1,0 +1,11 @@
+# Netlify configuration
+
+# If you prefer keeping your frontend endpoint as /api/send-reservation-email
+# instead of using /.netlify/functions/send-reservation-email directly,
+# you can uncomment this rewrite.
+#
+# [[redirects]]
+# from = "/api/send-reservation-email"
+# to = "/.netlify/functions/send-reservation-email"
+# status = 200
+

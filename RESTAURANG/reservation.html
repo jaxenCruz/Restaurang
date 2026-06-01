@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reserve — Nkemdirim</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">Nke<span>m</span>dirim</a>
+
+    <ul class="nav-links">
+      <li><a href="about.html">Our Story</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="reservation.html">Reserve</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <a href="reservation.html" class="nav-reserve">Book a Table</a>
+    <div class="hamburger" id="hamburger" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" onclick="toggleMobileNav()">✕</button>
+    <a href="about.html" onclick="toggleMobileNav()">Our Story</a>
+    <a href="menu.html" onclick="toggleMobileNav()">Menu</a>
+    <a href="reservation.html" onclick="toggleMobileNav()">Reserve</a>
+    <a href="contact.html" onclick="toggleMobileNav()">Contact</a>
+  </div>
+
+  <!-- RESERVATION -->
+  <section id="reservation">
+    <div class="reservation-pattern"></div>
+    <div class="reservation-inner">
+      <div class="reservation-info">
+        <div class="section-eyebrow">Reserve Your Table</div>
+        <h2 class="section-title">An <em>Unforgettable</em> Evening Awaits</h2>
+        <p>Whether it's an intimate dinner, a family gathering, or a special celebration — Nkemdirim sets the perfect stage. Reserve your table and let us do the rest.</p>
+
+        <div class="hours-grid">
+          <div class="hours-row"><span>Monday – Thursday</span><span>12:00 – 22:00</span></div>
+          <div class="hours-row"><span>Friday – Saturday</span><span>12:00 – 23:30</span></div>
+          <div class="hours-row"><span>Sunday</span><span>13:00 – 21:00</span></div>
+        </div>
+      </div>
+
+      <div class="res-form">
+        <div class="res-form-title">Book a Table</div>
+        <div id="resFormContent">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" id="resName" placeholder="Your full name">
+            </div>
+            <div class="form-group">
+              <label>Phone</label>
+              <input type="tel" id="resPhone" placeholder="+237 6XX XXX XXX">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="resEmail" placeholder="your@email.com">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Date</label>
+              <input type="date" id="resDate">
+            </div>
+            <div class="form-group">
+              <label>Time</label>
+              <input type="time" id="resTime" min="12:00" max="22:00">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Number of Guests</label>
+            <select id="resGuests">
+              <option>1 Guest</option>
+              <option>2 Guests</option>
+              <option selected>3–4 Guests</option>
+              <option>5–6 Guests</option>
+              <option>7–10 Guests</option>
+              <option>10+ Guests (Private event)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Special Occasion</label>
+            <select id="resOccasion">
+              <option value="">None</option>
+              <option>Birthday</option>
+              <option>Anniversary</option>
+              <option>Business Dinner</option>
+              <option>Family Gathering</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Additional Requests</label>
+            <textarea rows="3" id="resNotes" placeholder="Dietary requirements, seating preferences..."></textarea>
+          </div>
+
+          <button class="btn-primary" style="width:100%; border:none;" onclick="submitReservation()">Confirm Reservation</button>
+        </div>
+
+        <div class="success-msg" id="resSuccess">
+          <div class="success-icon">✅</div>
+          <h3>Reservation Confirmed!</h3>
+          <p>We look forward to welcoming you.<br>A confirmation will be sent to your phone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logo">Nke<span>m</span>dirim</div>
+    <div class="footer-tagline">The Taste of Cameroon's Heart</div>
+    <div class="footer-divider"></div>
+    <div class="footer-links">
+      <a href="about.html">Our Story</a>
+      <a href="menu.html">Menu</a>
+      <a href="reservation.html">Reservations</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-copy">© 2025 Nkemdirim Restaurant. All rights reserved.</div>
+  </footer>
+
+  <script src="js/shared/nav.js"></script>
+  <script src="js/reservation/reservation.js"></script>
+  <script src="js/reservation/reservation-email.js"></script>
+</body>
+</html>
+
+

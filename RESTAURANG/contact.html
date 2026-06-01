@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Nkemdirim</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">Nke<span>m</span>dirim</a>
+
+    <ul class="nav-links">
+      <li><a href="about.html">Our Story</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="reservation.html">Reserve</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <a href="reservation.html" class="nav-reserve">Book a Table</a>
+    <div class="hamburger" id="hamburger" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" onclick="toggleMobileNav()">✕</button>
+    <a href="about.html" onclick="toggleMobileNav()">Our Story</a>
+    <a href="menu.html" onclick="toggleMobileNav()">Menu</a>
+    <a href="reservation.html" onclick="toggleMobileNav()">Reserve</a>
+    <a href="contact.html" onclick="toggleMobileNav()">Contact</a>
+  </div>
+
+  <section id="contact">
+    <div class="contact-inner">
+      <div class="section-eyebrow">Find Us</div>
+      <h2 class="section-title">Get in <em>Touch</em></h2>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-icon">📍</div>
+          <div class="contact-card-title">Location</div>
+          <div class="contact-card-text">Avenue Kennedy, Quartier Bastos<br>Opposite the French Embassy<br>Cameroon</div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">📞</div>
+          <div class="contact-card-title">Phone & WhatsApp</div>
+          <div class="contact-card-text">+237 6 76 23 98 96<br>Available 9am 910pm daily</div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">✉️</div>
+          <div class="contact-card-title">Email & Social</div>
+          <div class="contact-card-text">jboy35748@gmail.com<br>Instagram · Facebook · TikTok</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logo">Nke<span>m</span>dirim</div>
+    <div class="footer-tagline">The Taste of Cameroon's Heart</div>
+    <div class="footer-divider"></div>
+    <div class="footer-links">
+      <a href="about.html">Our Story</a>
+      <a href="menu.html">Menu</a>
+      <a href="reservation.html">Reservations</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-copy">© 2025 Nkemdirim Restaurant. All rights reserved.</div>
+  </footer>
+
+  <script src="js/shared/nav.js"></script>
+  <script src="js/index/home.js"></script>
+</body>
+</html>
+
+

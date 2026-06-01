@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Nkemdirim</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">Nke<span>m</span>dirim</a>
+
+    <ul class="nav-links">
+      <li><a href="about.html">Our Story</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="reservation.html">Reserve</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <a href="reservation.html" class="nav-reserve">Book a Table</a>
+    <div class="hamburger" id="hamburger" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" onclick="toggleMobileNav()">✕</button>
+    <a href="about.html" onclick="toggleMobileNav()">Our Story</a>
+    <a href="menu.html" onclick="toggleMobileNav()">Menu</a>
+    <a href="reservation.html" onclick="toggleMobileNav()">Reserve</a>
+    <a href="contact.html" onclick="toggleMobileNav()">Contact</a>
+  </div>
+
+  <!-- MENU -->
+  <section id="menu">
+    <div class="menu-header">
+      <div>
+        <div class="section-eyebrow">Culinary Excellence</div>
+        <h2 class="section-title">Our <em>Menu</em></h2>
+      </div>
+      <div class="menu-tabs">
+        <button class="menu-tab active" onclick="switchTab('starters', this)">Starters</button>
+        <button class="menu-tab" onclick="switchTab('mains', this)">Mains</button>
+        <button class="menu-tab" onclick="switchTab('desserts', this)">Desserts</button>
+        <button class="menu-tab" onclick="switchTab('drinks', this)">Drinks</button>
+      </div>
+    </div>
+
+    <div class="menu-grid">
+      <!-- STARTERS -->
+      <div class="menu-section active" id="starters">
+        <div class="menu-item" onclick="addToCart('Kati Kati (Half)', 3500)">
+          <div class="menu-item-header">
+            <div class="menu-item-name">Kati Kati</div>
+            <div class="menu-item-price">3,500 FCFA</div>
+          </div>
+          <div class="menu-item-desc">Flame-grilled chicken marinated in a secret blend of Cameroonian spices, served with plantain chips.</div>
+          <div class="menu-item-tags"><span class="tag spicy">Spicy</span><span class="tag popular">Popular</span></div>
+          <button class="menu-add-btn">+</button>
+        </div>
+
+        <div class="menu-item" onclick="addToCart('Suya Skewers', 2800)">
+          <div class="menu-item-header">
+            <div class="menu-item-name">Suya Skewers</div>
+            <div class="menu-item-price">2,800 FCFA</div>
+          </div>
+          <div class="menu-item-desc">Tender beef skewers dusted in ground peanut spice mix, grilled over open flame. A northern Cameroon classic.</div>
+          <div class="menu-item-tags"><span class="tag spicy">Spicy</span></div>
+          <button class="menu-add-btn">+</button>
+        </div>
+
+        <div class="menu-item" onclick="addToCart('Corn Chaff', 1800)">
+          <div class="menu-item-header">
+            <div class="menu-item-name">Corn Chaff</div>
+            <div class="menu-item-price">1,800 FCFA</div>
+          </div>
+          <div class="menu-item-desc">A hearty mix of corn and black-eyed beans slow-cooked with palm oil and aromatic spices.</div>
+          <div class="menu-item-tags"><span class="tag">Vegetarian</span></div>
+          <button class="menu-add-btn">+</button>
+        </div>
+
+        <div class="menu-item" onclick="addToCart('Puff Puff Plate', 1200)">
+          <div class="menu-item-header">
+            <div class="menu-item-name">Puff Puff Plate</div>
+            <div class="menu-item-price">1,200 FCFA</div>
+          </div>
+          <div class="menu-item-desc">Golden deep-fried dough balls, lightly sweetened and dusted with sugar. A beloved street-food favourite.</div>
+          <div class="menu-item-tags"><span class="tag">Snack</span></div>
+          <button class="menu-add-btn">+</button>
+        </div>
+      </div>
+
+      <!-- MAINS -->
+      <div class="menu-section" id="mains">
+        <div class="menu-item" onclick="addToCart('Ndolé', 5500)">
+          <div class="menu-item-header">
+            <div class="menu-item-name">Ndolé</div>
+            <div class="menu-item-price">5,500 FCFA</div>
+          </div>
+          <div class="menu-item-desc">Cameroon&apos;s national dish — bitter leaves slow-stewed with ground peanuts, smoked fish and beef. Served with plantain or rice.</div>
+          <div class="menu-item-tags"><span class="tag popular">Signature</span></div>
+          <button class="menu-add-btn">+</button>
+        </div>
+
+        <div class="menu-item" onclick="addToCart('Achu Soup', 6000)">
+          <div class="menu-item-header">
+            <div class="menu-item-name">Achu Soup</div>
+            <div class="menu-item-price">6,000 FCFA</div>
+          </div>
+          <div class="menu-item-desc">Pounded cocoyam served with a rich yellow palm-oil soup with beef, tripe and aromatic spices. A Grassfield treasure.</div>
+          <div class="menu-item-tags"><span class="tag popular">Popular</span></div>
+          <button class="menu-add-btn">+</button>
+        </div>
+
+        <div class="menu-item" onclick="addToCart('Eru & Fufu', 5000)">
+          <div class="menu-item-header">
+            <div class="menu-item-name">Eru &amp; Waterleaf Fufu</div>
+            <div class="menu-item-price">5,000 FCFA</div>
+          </div>
+          <div class="menu-item-desc">Finely shredded eru leaves cooked with waterleaf, crayfish and palm oil. Served with corn fufu. A southwestern gem.</div>
+          <div class="menu-item-tags"><span class="tag">Wholesome</span></div>
+          <button class="menu-add-btn">+</button>
+        </div>
+
+        <div class="menu-item" onclick="addToCart('Okok with Miondo', 4800)">
+          <div class="menu-item-header">
+            <div class="menu-item-name">Okok with Miondo</div>
+            <div class="menu-item-price">4,800 FCFA</div>
+          </div>
+          <div class="menu-item-desc">Gnetum leaves cooked with palm oil, smoked fish and crayfish. Served with traditional cassava sticks.</div>
+          <div class="menu-item-tags"><span class="tag">Traditional</span></div>
+          <button class="menu-add-btn">+</button>
+        </div>
+
+        <div class="menu-item" onclick="addToCart('Mbanga Soup', 5200)">
+          <div class="menu-item-header">
+            <div class="menu-item-name">Mbanga Soup</div>
+            <div class="menu-item-price">5,200 FCFA</div>
+          </div>
+          <div class="menu-item-desc">Palm nut cream soup with assorted meats and fresh spices. Rich, fragrant and deeply satisfying.</div>
+          <div class="menu-item-tags"><span class="tag spicy">Spicy</span><span class="tag popular">Popular</span></div>
+          <button class="menu-add-btn">+</button>
+        </div>
+
+        <div class="menu-item" onclick="addToCart('Poulet DG', 7500)">
+          <div class="menu-item-header">
+            <div class="menu-item-name">Poulet DG</div>
+            <div class="menu-item-price">7,500 FCFA</div>
+          </div>
+          <div class="menu-item-desc">Chicken sautéed with plantain, vegetables and aromatic spices — the dish of choice at Cameroonian celebrations.</div>
+          <div class="menu-item-tags"><span class="tag popular">Signature</span></div>
+          <button class="menu-add-btn">+</button>
+        </div>
+      </div>
+
+      <!-- DESSERTS -->
+      <div class="menu-section" id="desserts">
+        <div class="menu-item" onclick="addToCart('Banana Cake', 1500)">
+          <div class="menu-item-header">
+            <div class="menu-item-name">Cameroonian Banana Cake</div>
+            <div class="menu-item-price">1,500 FCFA</div>
+          </div>
+          <div class="menu-item-desc">A moist, lightly spiced banana cake made from ripe plantains and local spices. Served warm.</div>
+          <div class="menu-item-tags"><span class="tag">Sweet</span></div>
+          <button class="menu-add-btn">+</button>
+        </div>
+
+        <div class="menu-item" onclick="addToCart('Coconut Candy', 800)">
+          <div class="menu-item-header">
+            <div class="menu-item-name">Coconut Candy</div>
+            <div class="menu-item-price">800 FCFA</div>
+          </div>
+          <div class="menu-item-desc">Traditional coconut sweets made with fresh grated coconut and sugar, a nostalgic favourite.</div>
+          <div class="menu-item-tags"><span class="tag">Classic</span></div>
+          <button class="menu-add-btn">+</button>
+        </div>
+
+        <div class="menu-item" onclick="addToCart('Chin Chin Platter', 1000)">
+          <div class="menu-item-header">
+            <div class="menu-item-name">Chin Chin Platter</div>
+            <div class="menu-item-price">1,000 FCFA</div>
+          </div>
+          <div class="menu-item-desc">Crispy fried dough snacks lightly sweetened and flavoured with nutmeg. Perfect to end a meal.</div>
+          <div class="menu-item-tags"><span class="tag">Crunchy</span></div>
+          <button class="menu-add-btn">+</button>
+        </div>
+      </div>
+
+      <!-- DRINKS -->
+      <div class="menu-section" id="drinks">
+        <div class="menu-item" onclick="addToCart('Folère Juice', 1000)">
+          <div class="menu-item-header">
+            <div class="menu-item-name">Folère (Hibiscus) Juice</div>
+            <div class="menu-item-price">1,000 FCFA</div>
+          </div>
+          <div class="menu-item-desc">Refreshing deep-red hibiscus flower infusion, served chilled with a hint of ginger and cloves.</div>
+          <div class="menu-item-tags"><span class="tag">Refreshing</span></div>
+          <button class="menu-add-btn">+</button>
+        </div>
+
+        <div class="menu-item" onclick="addToCart('Palm Wine', 1200)">
+          <div class="menu-item-header">
+            <div class="menu-item-name">Fresh Palm Wine</div>
+            <div class="menu-item-price">1,200 FCFA</div>
+          </div>
+          <div class="menu-item-desc">Naturally fermented palm sap, milky and mildly sweet. A true taste of Cameroonian heritage.</div>
+          <div class="menu-item-tags"><span class="tag">Traditional</span></div>
+          <button class="menu-add-btn">+</button>
+        </div>
+
+        <div class="menu-item" onclick="addToCart('Ginger Lemon Drink', 900)">
+          <div class="menu-item-header">
+            <div class="menu-item-name">Ginger Lemon Infusion</div>
+            <div class="menu-item-price">900 FCFA</div>
+          </div>
+          <div class="menu-item-desc">Freshly pressed ginger with lemon and a touch of honey. Warming, bright and energising.</div>
+          <div class="menu-item-tags"><span class="tag">Health</span></div>
+          <button class="menu-add-btn">+</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CART BAR -->
+  <div class="cart-bar" id="cartBar">
+    <div class="cart-count" id="cartCount">0</div>
+    <div class="cart-info">
+      <p>Items in your order</p>
+      <strong id="cartTotal">0 FCFA</strong>
+    </div>
+    <button class="cart-checkout" onclick="openOrderModal()">View Order ➜</button>
+  </div>
+
+  <!-- ORDER MODAL -->
+  <div class="modal-overlay" id="orderModal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeOrderModal()">4</button>
+      <h2>Your Order</h2>
+      <p class="subtitle">Review your items and place your order below</p>
+
+      <div class="cart-items" id="cartItemsList"></div>
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="modalTotal">0 FCFA</span>
+      </div>
+
+      <div id="orderFormSection">
+        <div class="order-form-title">Your Details</div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" id="orderName" placeholder="Your name">
+          </div>
+          <div class="form-group">
+            <label>Phone</label>
+            <input type="tel" id="orderPhone" placeholder="+237 6XX XXX XXX">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Order Type</label>
+          <select id="orderType">
+            <option value="dine-in">Dine In</option>
+            <option value="takeaway">Takeaway</option>
+            <option value="delivery">Delivery</option>
+          </select>
+        </div>
+
+        <div class="form-group" id="addressGroup" style="display:none;">
+          <label>Delivery Address</label>
+          <input type="text" id="orderAddress" placeholder="Enter delivery address">
+        </div>
+
+        <div class="form-group">
+          <label>Special Requests</label>
+          <textarea rows="2" id="orderNotes" placeholder="Allergies, preferences..."></textarea>
+        </div>
+
+        <button class="btn-primary" style="width:100%; margin-top:8px; border:none;" onclick="placeOrder()">Place Order</button>
+      </div>
+
+      <div class="success-msg" id="orderSuccess">
+        <div class="success-icon">37D</div>
+        <h3>Order Received!</h3>
+        <p>Thank you! We'll confirm your order shortly.<br>Expect a call within 5 minutes.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-logo">Nke<span>m</span>dirim</div>
+    <div class="footer-tagline">The Taste of Cameroon's Heart</div>
+    <div class="footer-divider"></div>
+    <div class="footer-links">
+      <a href="about.html">Our Story</a>
+      <a href="menu.html">Menu</a>
+      <a href="reservation.html">Reservations</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-copy">© 2025 Nkemdirim Restaurant. All rights reserved.</div>
+  </footer>
+
+  <script src="js/shared/nav.js"></script>
+  <script src="js/menu/menu-tabs.js"></script>
+  <script src="js/menu/menu-cart.js"></script>
+</body>
+</html>
+
+
